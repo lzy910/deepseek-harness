@@ -32,7 +32,7 @@ npx @deepseek-ai/dsh web
 
 ### 从源码运行
 
-如需从仓库源码运行：
+从仓库源码启动 Web UI，请依次运行以下命令：
 
 ```sh
 git clone https://github.com/deepseek-ai/deepseek-harness.git
@@ -42,7 +42,7 @@ pnpm run build
 pnpm dsh web
 ```
 
-`pnpm run build` 会准备仓库产物。`pnpm dsh web` 会直接使用这些已构建产物，不会重新构建。
+`pnpm run build` 会生成运行所需的构建产物。`pnpm dsh web` 会直接使用这些产物启动 Web UI，无需重新构建。
 
 ## 社区与支持
 
