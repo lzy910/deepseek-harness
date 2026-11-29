@@ -32,7 +32,7 @@ npx @deepseek-ai/dsh web
 
 ### 从源码运行
 
-如需从仓库源码运行：
+从仓库源码启动 Web UI，请依次运行以下命令：
 
 ```sh
 git clone https://github.com/deepseek-ai/deepseek-harness.git
